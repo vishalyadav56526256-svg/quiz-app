@@ -1,0 +1,16 @@
+  [
+    {
+        "question":"which language runs in aweb browers?",
+        "option":["java","python","c","javascript"],
+        "answer":"javascript"
+    },
+    {
+        "question":"what does css stand for",
+        "option":["central style sheet","cascading style sheets","cascading simple sheet","cars suvs sailboats"],
+        "answer":"cascading style sheets"
+    },
+     { "question": "what year was javascript build",
+        "option":["2994","1996","1930","1993"],
+        "answer":"1996"
+     }
+]
